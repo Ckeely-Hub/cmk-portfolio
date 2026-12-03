@@ -1866,9 +1866,7 @@ body.home-page .hero {
 }
 
 .prompt-category-list {
-	margin: 10px 0 18px;
-	padding-left: 22px;
-	list-style: disc;
+	margin: 10px 0 0;
 }
 
 .prompt-category-list li {
@@ -1879,7 +1877,7 @@ body.home-page .hero {
 
 .prompt-examples-image {
 	width: 65%;
-	margin-inline: auto;
+	margin: 18px auto 0;
 	border-radius: 12px;
 	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
 }
