@@ -695,6 +695,17 @@ a.about-action--copy:hover {
 	box-shadow: 0 3px 10px rgb(38 60 74 / 12%);
 }
 
+div.project-hero-media {
+	display: grid;
+	place-items: center;
+	border: 1px solid rgb(51 101 138 / 24%);
+	background: #FFFFFF;
+	color: var(--color-structure);
+	font-family: var(--font-heading);
+	font-size: 16px;
+	font-weight: 700;
+}
+
 .project-facts {
 	display: grid;
 	grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -780,6 +791,15 @@ a.about-action--copy:hover {
 	margin: 16px 0 0;
 	font-size: 16px;
 	line-height: 1.7;
+}
+
+.project-results h3 {
+	margin: 24px 0 0;
+	color: #2678B7;
+	font-family: var(--font-heading);
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 1.4;
 }
 
 .services-page {
@@ -1059,6 +1079,7 @@ a.about-action--copy:hover {
 }
 
 .project-timeline {
+	--timeline-color: #2678B7;
 	position: relative;
 	margin: 16px 0 0;
 	padding: 0;
@@ -1184,6 +1205,22 @@ a.about-action--copy:hover {
 	stroke-linecap: round;
 	stroke-linejoin: round;
 	stroke-width: 2.6;
+}
+
+.timeline-number {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	width: 44px;
+	height: 44px;
+	place-items: center;
+	border-radius: 50%;
+	background: var(--timeline-color);
+	color: #FFFFFF;
+	font-family: var(--font-heading);
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 1;
 }
 
 .timeline-entry {
