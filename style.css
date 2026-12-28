@@ -1962,3 +1962,16 @@ body.home-page .hero {
 	height: 100%;
 	object-fit: contain;
 }
+
+.project-overview-copy h3 {
+	margin: 24px 0 12px;
+	color: var(--color-structure);
+	font-family: var(--font-heading);
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 1.35;
+}
+
+.project-overview-copy > p:last-child {
+	margin-top: 16px;
+}
