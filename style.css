@@ -764,6 +764,22 @@ div.project-hero-media {
 	line-height: 1.7;
 }
 
+.project-overview-copy {
+	min-width: 0;
+}
+
+.project-overview-copy ul {
+	margin: 12px 0;
+	padding-left: 24px;
+}
+
+.project-overview-copy li {
+	margin: 8px 0;
+	padding-left: 4px;
+	font-size: 16px;
+	line-height: 1.7;
+}
+
 .project-copy-section {
 	width: 100%;
 	max-width: none;
