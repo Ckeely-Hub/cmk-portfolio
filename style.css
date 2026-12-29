@@ -820,6 +820,60 @@ div.project-hero-media {
 	min-width: 0;
 }
 
+.project-overview-copy p.overview-role-row {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	margin: 16px 0;
+}
+
+.project-overview-copy > p:first-of-type {
+	margin: 0 0 16px;
+}
+
+.project-overview-copy > p:last-child {
+	margin: 16px 0 0;
+}
+
+.overview-role-icon {
+	flex: 0 0 32px;
+	width: 32px;
+	height: 32px;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 2.4;
+}
+
+.overview-role-row--developer .overview-role-icon {
+	color: #08A5A3;
+}
+
+.overview-role-row--designer .overview-role-icon {
+	color: #736ED1;
+}
+
+.overview-role-row--writer .overview-role-icon {
+	color: #1B8BBB;
+}
+
+.overview-role {
+	font-weight: 700;
+}
+
+.overview-role--developer {
+	color: #08A5A3;
+}
+
+.overview-role--designer {
+	color: #736ED1;
+}
+
+.overview-role--writer {
+	color: #1B8BBB;
+}
+
 .project-overview-copy ul {
 	margin: 12px 0;
 	padding-left: 24px;
@@ -830,6 +884,35 @@ div.project-hero-media {
 	padding-left: 4px;
 	font-size: 16px;
 	line-height: 1.7;
+}
+
+.meet-the-creek-page .creek-contributions {
+	display: grid;
+	gap: 16px;
+	margin: 16px 0;
+}
+
+.meet-the-creek-page .creek-contribution {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	margin: 0;
+}
+
+.meet-the-creek-page .creek-contribution-icon {
+	flex: 0 0 28px;
+	width: 28px;
+	height: 28px;
+	fill: none;
+	stroke: #2678B7;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 1.8;
+}
+
+.meet-the-creek-page .creek-contribution-label {
+	color: #2678B7;
+	font-weight: 700;
 }
 
 .project-copy-section {
