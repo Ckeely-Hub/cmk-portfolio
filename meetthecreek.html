@@ -132,36 +132,60 @@
 						<span class="timeline-number" aria-hidden="true">4</span>
 						<article class="timeline-entry" aria-labelledby="stage-design">
 							<h3 id="stage-design">Prototype</h3>
+							<p>Select a topic to view the prototype details:</p>
 							<div class="timeline-details">
 								<div class="prototype-tabs" role="region" aria-label="Prototype details">
 									<div class="prototype-tab-list" role="tablist" aria-label="Prototype topics">
-										<button class="prototype-tab" id="prototype-tab-branding" type="button" role="tab" aria-selected="false" aria-controls="prototype-panel-branding" tabindex="-1">Design System: CLC Branding</button>
-										<button class="prototype-tab" id="prototype-tab-signage" type="button" role="tab" aria-selected="false" aria-controls="prototype-panel-signage" tabindex="-1">User Acquisition: Physical Signage</button>
-										<button class="prototype-tab" id="prototype-tab-onboarding" type="button" role="tab" aria-selected="true" aria-controls="prototype-panel-onboarding" tabindex="0">User Activation: Interactive Onboarding</button>
+										<button class="prototype-tab" id="prototype-tab-branding" type="button" role="tab" aria-selected="false" aria-controls="prototype-panel-branding" tabindex="-1">CLC Visual Identity</button>
+										<button class="prototype-tab" id="prototype-tab-signage" type="button" role="tab" aria-selected="false" aria-controls="prototype-panel-signage" tabindex="-1">Creek Signage</button>
+										<button class="prototype-tab" id="prototype-tab-onboarding" type="button" role="tab" aria-selected="true" aria-controls="prototype-panel-onboarding" tabindex="0">Onboarding Experience</button>
 									</div>
 									<div class="prototype-tab-panel" id="prototype-panel-branding" role="tabpanel" aria-labelledby="prototype-tab-branding" hidden>
+										<h4>Design System: CLC Branding</h4>
 										<p>We began by revisiting CLC's branding to ensure consistent visual design across all of our mini-games. We noticed that CLC used a wide variety of fonts and colors, so we created a style sheet with simplified colors and typography. We passed this style sheet back to the client and translated the guide into Figma variables. This would be essential to creating our componentry and establishing a coherent visual identity across all mini-games.</p>
 									</div>
 									<div class="prototype-tab-panel" id="prototype-panel-signage" role="tabpanel" aria-labelledby="prototype-tab-signage" hidden>
+										<h4>User Acquisition: Physical Signage</h4>
 										<p>Without an on-site guide, the physical signage has to independently catch a walker's attention and then prompt them to play the game. I accomplished these goals using the strategies described below.</p>
-										<h5>Goal 1: Catch attention</h5>
-										<ul>
-											<li><strong>Bright colors:</strong> In the creek environment, the bright colors of the sign will stand out against the natural earthy tones of the creek. The yellow-orange was selected from the monarch butterfly's coloring to achieve high contrast without relying on artificial hues, mirroring the way a California poppy naturally pops against a sea of foliage.</li>
-											<li><strong>Focal point:</strong> I placed a monarch butterfly in the center of the design to introduce a vibrant central focal point. Additionally, monarch butterflies are particularly beloved in California, reliably drawing more attention from the public than other wildlife featured on the sign. From this focal point, I used radial composition around the butterfly to naturally guide the visitor's eye towards surrounding paragraphs, which contain the game's information in an offline format.</li>
-										</ul>
-										<h5>Goal 2: Prompt readers to play the game</h5>
-										<ul>
-											<li><strong>Reading habits:</strong> I placed the heading “Play our Game” in the top-left corner of the sign so readers would immediately see the call to action (CTA). English is read top to bottom and left to right; as a result, readers' eyes automatically gravitate to the top-left corner of any visual display. In this case, that natural scanning pattern draws them straight to the word “Play,” instantly signaling that an interactive game is available.</li>
-											<li><strong>Prize information:</strong> I added a “Redeem a Prize!” section at the bottom of the game's instructions. Our research during the Empathize phase revealed that people are much more likely to engage with our experience when there is an incentive, so I made sure to include a section addressing the prize.</li>
-										</ul>
+										<div class="prototype-goals">
+											<article class="prototype-goal">
+												<h5><svg class="prototype-goal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.5-5.5 9.5-5.5 9.5 5.5 9.5 5.5-3.5 5.5-9.5 5.5S2.5 12 2.5 12Z"></path><circle cx="12" cy="12" r="2.75"></circle></svg><span>Goal 1: Catch attention</span></h5>
+													<div class="prototype-goal-item">
+															<p class="prototype-goal-label"><svg class="prototype-label-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.2 2.2M16.9 16.9l2.2 2.2M19.1 4.9l-2.2 2.2M7.1 16.9l-2.2 2.2"></path></svg><span>Bright colors</span></p>
+														<p>In the creek environment, the bright colors of the sign will stand out against the natural earthy tones of the creek. The yellow-orange was selected from the monarch butterfly's coloring to achieve high contrast without relying on artificial hues, mirroring the way a California poppy naturally pops against a sea of foliage.</p>
+													</div>
+													<div class="prototype-goal-item">
+															<p class="prototype-goal-label"><svg class="prototype-label-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="2.5"></circle></svg><span>Focal point</span></p>
+														<p>I placed a monarch butterfly in the center of the design to introduce a vibrant central focal point. Additionally, monarch butterflies are particularly beloved in California, reliably drawing more attention from the public than other wildlife featured on the sign. From this focal point, I used radial composition around the butterfly to naturally guide the visitor's eye towards surrounding paragraphs, which contain the game's information in an offline format.</p>
+													</div>
+											</article>
+											<article class="prototype-goal">
+												<h5><svg class="prototype-goal-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.2 7h7.6c2.7 0 4.9 2.1 5.2 4.8l.5 4.4c.2 1.8-2 2.9-3.3 1.7l-2.1-2H7.9l-2.1 2c-1.3 1.2-3.5.1-3.3-1.7l.5-4.4C3.3 9.1 5.5 7 8.2 7Z"></path><path d="M8 10v4M6 12h4M16.5 10.5h.01M18.5 12.5h.01"></path></svg><span>Goal 2: Prompt gameplay</span></h5>
+													<div class="prototype-goal-item">
+															<p class="prototype-goal-label"><svg class="prototype-label-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 9h10M4 13h16M4 17h10"></path></svg><span>Left-aligned CTA</span></p>
+														<p>I placed the heading “Play our Game” in the top-left corner of the sign so readers would immediately see the call to action (CTA). English is read top to bottom and left to right; as a result, readers' eyes automatically gravitate to the top-left corner of any visual display. In this case, that natural scanning pattern draws them straight to the word “Play,” instantly signaling that an interactive game is available.</p>
+													</div>
+													<div class="prototype-goal-item">
+															<p class="prototype-goal-label"><svg class="prototype-label-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9h18v4H3zM5 13h14v8H5zM12 9v12M7.5 9C5.5 9 5 7.8 5 6.8 5 5.8 5.8 5 6.8 5c2.2 0 5.2 4 5.2 4M16.5 9c2 0 2.5-1.2 2.5-2.2C19 5.8 18.2 5 17.2 5c-2.2 0-5.2 4-5.2 4"></path></svg><span>Prize information</span></p>
+														<p>I added a “Redeem a Prize!” section at the bottom of the game's instructions. Our research during the Empathize phase revealed that people are much more likely to engage with our experience when there is an incentive, so I made sure to include a section addressing the prize.</p>
+													</div>
+											</article>
+										</div>
 									</div>
 									<div class="prototype-tab-panel" id="prototype-panel-onboarding" role="tabpanel" aria-labelledby="prototype-tab-onboarding">
+										<h4>User Activation: Interactive Onboarding</h4>
 										<p>Onboarding shapes whether a player stays or quits early, so every detail has to actively support user activation. Since everyone has different needs from onboarding, I used a variety of strategies to support self-paced user activation.</p>
 										<p>Firstly, I split the tutorial into two distinct halves:</p>
-										<ul>
-											<li>Frames 1-4: Covers UI and features specific to our app. Allows users with high technological familiarity to quickly understand game mechanics.</li>
-											<li>Frames 5+: Demonstrates the AR features and gameplay loop. Designed for users who prefer hands-on learning, as well as users unfamiliar with AR.</li>
-										</ul>
+										<div class="prototype-goals onboarding-goals">
+											<article class="prototype-goal onboarding-goal">
+												<h5 class="prototype-goal-label onboarding-frame-label"><svg class="prototype-label-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="10" y="1" width="13" height="9" rx="1"></rect><rect x="7.5" y="4" width="13" height="9" rx="1" fill="#FFFFFF"></rect><rect x="5" y="7" width="13" height="9" rx="1" fill="#FFFFFF"></rect><rect x="2.5" y="10" width="13" height="9" rx="1" fill="#FFFFFF"></rect></svg><span>Frames 1-4</span></h5>
+												<p>Covers UI and features specific to our app. Allows users with high technological familiarity to quickly understand game mechanics.</p>
+											</article>
+											<article class="prototype-goal onboarding-goal">
+												<h5 class="prototype-goal-label onboarding-frame-label"><svg class="prototype-label-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="10" y="1" width="13" height="9" rx="1"></rect><rect x="7.5" y="4" width="13" height="9" rx="1" fill="#FFFFFF"></rect><rect x="5" y="7" width="13" height="9" rx="1" fill="#FFFFFF"></rect><rect x="2.5" y="10" width="13" height="9" rx="1" fill="#FFFFFF"></rect><path d="M9 12.5v4M7 14.5h4"></path></svg><span>Frames 5+</span></h5>
+												<p>Demonstrates the AR features and gameplay loop. Designed for users who prefer hands-on learning, as well as users unfamiliar with AR.</p>
+											</article>
+										</div>
 										<p>Secondly, I added a prominent skip button to let users decide their own point at which they felt comfortable switching over to gameplay. Accommodating different needs allows users autonomy over their own experience, which decreases the potential for frustration. Another strategy for reducing frustration was to use the task bar as a progress indicator of the tutorial, simultaneously introducing a core UI element while reducing impatience.</p>
 										<p>From there, the flow briefly highlights the rest of the top navigation bar, satisfying players' natural curiosity about the surrounding icons while their attention is already at the top of the screen. The flow then proceeds to a demonstration that provides hands-on experience with the interactive AR, field journal, and map features. Below are select onboarding screens along with a link to the interactive flow in Figma.</p>
 									</div>
@@ -175,9 +199,9 @@
 							<h3 id="stage-test">Test</h3>
 							<div class="timeline-details">
 								<h4>Eye-tracking</h4>
-								<p>We conducted eye-tracking tests using Tobii Pro Labs 5 to see if our designs effectively guided users towards playing the game. While the prize section of Nate's design attracted more attention than mine, my left-aligned game section drew more overall eye traffic. Moving forward, we merged the strongest features of each concept, building the final sign around my design's core structure.</p>
+								<p>We conducted eye-tracking tests using Tobii Pro Labs 5 to see if Nate and I's signage designs effectively guided users towards playing the game. While the prize section of Nate's design attracted more attention than mine, my left-aligned game section drew more overall eye traffic as hypothesized in the Prototype phase. Moving forward, we merged the strongest features of each concept, building the final sign around my design's core structure.</p>
 								<h4>Usability Testing</h4>
-								<p>After completing mid-fi screens and adding minimal clickable functionality, we set up a stand on campus and conducted guerrilla usability testing. We asked individuals to go through our onboarding experience and one narrative while describing their thoughts out loud. Our team noted if anybody struggled with any elements of the game, and we documented any feedback they had at the end of the experience.</p>
+								<p>After completing mid-fi screens and adding minimal clickable functionality to the onboarding and mini-game prototypes, we set up a stand on campus and conducted guerrilla usability testing. We asked individuals to go through onboarding and one narrative while describing their thoughts out loud. Our team noted if anybody struggled with any elements of the game, and we documented any feedback they had at the end of the experience.</p>
 								<p>Most friction came from prototype constraints rather than the game flow itself. For example, the field journal button wasn't wired on every screen, and frames sized to an iPhone 16 cropped awkwardly on other test devices. Separating those setup artifacts from true usability issues confirmed the core flow held up, and we cleaned up missing links and scaling before final handoff.</p>
 							</div>
 						</article>
