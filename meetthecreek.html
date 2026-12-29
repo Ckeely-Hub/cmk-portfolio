@@ -133,29 +133,39 @@
 						<article class="timeline-entry" aria-labelledby="stage-design">
 							<h3 id="stage-design">Prototype</h3>
 							<div class="timeline-details">
-								<h4>Design System: CLC Branding</h4>
-								<p>We began by revisiting CLC's branding to ensure consistent visual design across all of our mini-games. We noticed that CLC used a wide variety of fonts and colors, so we created a style sheet with simplified colors and typography. We passed this style sheet back to the client and translated the guide into Figma variables. This would be essential to creating our componentry and establishing a coherent visual identity across all mini-games.</p>
-								<h4>User Acquisition: Physical Signage</h4>
-								<p>Without an on-site guide, the physical signage has to independently catch a walker's attention and then prompt them to play the game. I accomplished these goals using the strategies described below.</p>
-									<h5>Goal 1: Catch attention</h5>
+								<div class="prototype-tabs" role="region" aria-label="Prototype details">
+									<div class="prototype-tab-list" role="tablist" aria-label="Prototype topics">
+										<button class="prototype-tab" id="prototype-tab-branding" type="button" role="tab" aria-selected="false" aria-controls="prototype-panel-branding" tabindex="-1">Design System: CLC Branding</button>
+										<button class="prototype-tab" id="prototype-tab-signage" type="button" role="tab" aria-selected="false" aria-controls="prototype-panel-signage" tabindex="-1">User Acquisition: Physical Signage</button>
+										<button class="prototype-tab" id="prototype-tab-onboarding" type="button" role="tab" aria-selected="true" aria-controls="prototype-panel-onboarding" tabindex="0">User Activation: Interactive Onboarding</button>
+									</div>
+									<div class="prototype-tab-panel" id="prototype-panel-branding" role="tabpanel" aria-labelledby="prototype-tab-branding" hidden>
+										<p>We began by revisiting CLC's branding to ensure consistent visual design across all of our mini-games. We noticed that CLC used a wide variety of fonts and colors, so we created a style sheet with simplified colors and typography. We passed this style sheet back to the client and translated the guide into Figma variables. This would be essential to creating our componentry and establishing a coherent visual identity across all mini-games.</p>
+									</div>
+									<div class="prototype-tab-panel" id="prototype-panel-signage" role="tabpanel" aria-labelledby="prototype-tab-signage" hidden>
+										<p>Without an on-site guide, the physical signage has to independently catch a walker's attention and then prompt them to play the game. I accomplished these goals using the strategies described below.</p>
+										<h5>Goal 1: Catch attention</h5>
 										<ul>
 											<li><strong>Bright colors:</strong> In the creek environment, the bright colors of the sign will stand out against the natural earthy tones of the creek. The yellow-orange was selected from the monarch butterfly's coloring to achieve high contrast without relying on artificial hues, mirroring the way a California poppy naturally pops against a sea of foliage.</li>
 											<li><strong>Focal point:</strong> I placed a monarch butterfly in the center of the design to introduce a vibrant central focal point. Additionally, monarch butterflies are particularly beloved in California, reliably drawing more attention from the public than other wildlife featured on the sign. From this focal point, I used radial composition around the butterfly to naturally guide the visitor's eye towards surrounding paragraphs, which contain the game's information in an offline format.</li>
 										</ul>
-									<h5>Goal 2: Prompt readers to play the game</h5>
+										<h5>Goal 2: Prompt readers to play the game</h5>
 										<ul>
 											<li><strong>Reading habits:</strong> I placed the heading “Play our Game” in the top-left corner of the sign so readers would immediately see the call to action (CTA). English is read top to bottom and left to right; as a result, readers' eyes automatically gravitate to the top-left corner of any visual display. In this case, that natural scanning pattern draws them straight to the word “Play,” instantly signaling that an interactive game is available.</li>
 											<li><strong>Prize information:</strong> I added a “Redeem a Prize!” section at the bottom of the game's instructions. Our research during the Empathize phase revealed that people are much more likely to engage with our experience when there is an incentive, so I made sure to include a section addressing the prize.</li>
 										</ul>
-								<h4>User Activation: Interactive Onboarding</h4>
-								<p>Onboarding shapes whether a player stays or quits early, so every detail has to actively support user activation. Since everyone has different needs from onboarding, I used a variety of strategies to support self-paced user activation.</p>
-								<p>Firstly, I split the tutorial into two distinct halves:</p>
-									<ul>
-										<li>Frames 1-4: Covers UI and features specific to our app. Allows users with high technological familiarity to quickly understand game mechanics.</li>
-										<li>Frames 5+: Demonstrates the AR features and gameplay loop. Designed for users who prefer hands-on learning, as well as users unfamiliar with AR.</li>
-									</ul>
-								<p>Secondly, I added a prominent skip button to let users decide their own point at which they felt comfortable switching over to gameplay. Accommodating different needs allows users autonomy over their own experience, which decreases the potential for frustration. Another strategy for reducing frustration was to use the task bar as a progress indicator of the tutorial, simultaneously introducing a core UI element while reducing impatience.</p>
-								<p>From there, the flow briefly highlights the rest of the top navigation bar, satisfying players' natural curiosity about the surrounding icons while their attention is already at the top of the screen. The flow then proceeds to a demonstration that provides hands-on experience with the interactive AR, field journal, and map features. Below are select onboarding screens along with a link to the interactive flow in Figma.</p>
+									</div>
+									<div class="prototype-tab-panel" id="prototype-panel-onboarding" role="tabpanel" aria-labelledby="prototype-tab-onboarding">
+										<p>Onboarding shapes whether a player stays or quits early, so every detail has to actively support user activation. Since everyone has different needs from onboarding, I used a variety of strategies to support self-paced user activation.</p>
+										<p>Firstly, I split the tutorial into two distinct halves:</p>
+										<ul>
+											<li>Frames 1-4: Covers UI and features specific to our app. Allows users with high technological familiarity to quickly understand game mechanics.</li>
+											<li>Frames 5+: Demonstrates the AR features and gameplay loop. Designed for users who prefer hands-on learning, as well as users unfamiliar with AR.</li>
+										</ul>
+										<p>Secondly, I added a prominent skip button to let users decide their own point at which they felt comfortable switching over to gameplay. Accommodating different needs allows users autonomy over their own experience, which decreases the potential for frustration. Another strategy for reducing frustration was to use the task bar as a progress indicator of the tutorial, simultaneously introducing a core UI element while reducing impatience.</p>
+										<p>From there, the flow briefly highlights the rest of the top navigation bar, satisfying players' natural curiosity about the surrounding icons while their attention is already at the top of the screen. The flow then proceeds to a demonstration that provides hands-on experience with the interactive AR, field journal, and map features. Below are select onboarding screens along with a link to the interactive flow in Figma.</p>
+									</div>
+								</div>
 							</div>
 						</article>
 					</li>

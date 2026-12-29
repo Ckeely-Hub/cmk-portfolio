@@ -114,6 +114,50 @@ if (mobileMenuButton) {
 	}
 }
 
+const prototypeTabs = document.querySelector(".prototype-tabs");
+
+if (prototypeTabs) {
+	const tabs = Array.from(prototypeTabs.querySelectorAll('[role="tab"]'));
+	const panels = Array.from(prototypeTabs.querySelectorAll('[role="tabpanel"]'));
+
+	function activatePrototypeTab(tab) {
+		tabs.forEach((candidate) => {
+			const isActive = candidate === tab;
+			candidate.setAttribute("aria-selected", String(isActive));
+			candidate.tabIndex = isActive ? 0 : -1;
+		});
+
+		panels.forEach((panel) => {
+			panel.hidden = panel.id !== tab.getAttribute("aria-controls");
+		});
+	}
+
+	tabs.forEach((tab, index) => {
+		tab.addEventListener("click", () => activatePrototypeTab(tab));
+		tab.addEventListener("keydown", (event) => {
+			if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) {
+				return;
+			}
+
+			event.preventDefault();
+			let nextIndex = index;
+
+			if (event.key === "ArrowLeft") {
+				nextIndex = (index - 1 + tabs.length) % tabs.length;
+			} else if (event.key === "ArrowRight") {
+				nextIndex = (index + 1) % tabs.length;
+			} else if (event.key === "Home") {
+				nextIndex = 0;
+			} else if (event.key === "End") {
+				nextIndex = tabs.length - 1;
+			}
+
+			tabs[nextIndex].focus();
+			activatePrototypeTab(tabs[nextIndex]);
+		});
+	});
+}
+
 if (copyEmailButton && emailToast) {
 	let emailToastTimer;
 
