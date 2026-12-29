@@ -562,11 +562,13 @@ body.home-page .site-header {
 	border: 1px solid var(--color-container);
 	border-radius: 8px;
 	background: var(--color-container);
+	box-shadow: 0 4px 10px rgb(31 48 63 / 12%);
 	color: #FFFFFF;
 	font-family: var(--font-body);
 	font-size: 15px;
 	font-weight: 600;
 	line-height: 1.4;
+	transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease, color 180ms ease;
 }
 
 .about-action svg {
@@ -597,7 +599,54 @@ button.about-action:hover,
 a.about-action--copy:hover {
 	border-color: var(--color-interactive);
 	background: var(--color-interactive);
+	box-shadow: 0 7px 16px rgb(31 48 63 / 20%);
 	color: var(--color-text);
+}
+
+button.about-action:active,
+a.about-action--copy:active {
+	transform: translateY(2px) scale(0.985);
+	box-shadow: 0 2px 5px rgb(31 48 63 / 18%), inset 0 2px 4px rgb(31 48 63 / 12%);
+}
+
+.about-page .about-action--copy:hover {
+	border-color: rgb(51 101 138 / 48%);
+	background:
+		linear-gradient(135deg, rgb(38 120 183 / 58%), transparent 58%),
+		linear-gradient(315deg, rgb(85 221 224 / 52%), transparent 52%),
+		var(--color-canvas);
+	box-shadow: 0 8px 18px rgb(31 48 63 / 24%);
+	color: var(--color-text);
+}
+
+.about-page .about-action--copy:active {
+	background:
+		linear-gradient(135deg, rgb(38 120 183 / 68%), transparent 58%),
+		linear-gradient(315deg, rgb(85 221 224 / 62%), transparent 52%),
+		var(--color-canvas);
+	box-shadow: 0 2px 6px rgb(31 48 63 / 22%), inset 0 2px 5px rgb(31 48 63 / 14%);
+	transform: translateY(2px) scale(0.985);
+}
+
+.contact-page button.about-action:hover,
+.contact-page a.about-action--copy:hover {
+	border-color: rgb(51 101 138 / 48%);
+	background:
+		linear-gradient(135deg, rgb(38 120 183 / 58%), transparent 58%),
+		linear-gradient(315deg, rgb(85 221 224 / 52%), transparent 52%),
+		var(--color-canvas);
+	box-shadow: 0 8px 18px rgb(31 48 63 / 24%);
+	color: var(--color-text);
+}
+
+.contact-page button.about-action:active,
+.contact-page a.about-action--copy:active {
+	background:
+		linear-gradient(135deg, rgb(38 120 183 / 68%), transparent 58%),
+		linear-gradient(315deg, rgb(85 221 224 / 62%), transparent 52%),
+		var(--color-canvas);
+	box-shadow: 0 2px 6px rgb(31 48 63 / 22%), inset 0 2px 5px rgb(31 48 63 / 14%);
+	transform: translateY(2px) scale(0.985);
 }
 
 .about-action:focus-visible {
@@ -611,12 +660,15 @@ a.about-action--copy:hover {
 	color: var(--color-structure);
 }
 
-.about-action--resume:disabled {
+.about-page .about-action--resume:disabled {
+	border-color: rgb(51 101 138 / 36%);
 	background:
 		linear-gradient(135deg, rgb(38 120 183 / 42%), transparent 58%),
 		linear-gradient(315deg, rgb(85 221 224 / 36%), transparent 52%),
 		var(--color-canvas);
+	box-shadow: 0 4px 10px rgb(31 48 63 / 12%);
 	color: var(--color-text);
+	cursor: not-allowed;
 }
 
 .email-toast[hidden] {
@@ -2588,6 +2640,40 @@ body.home-page .hero {
 		scroll-behavior: auto !important;
 		transition-duration: 0.01ms !important;
 	}
+}
+
+.meet-the-creek-page .project-quote {
+	box-sizing: border-box;
+	width: 100%;
+	margin: 24px 0 0;
+	padding: 28px 32px;
+	border: 0;
+	border-radius: 12px;
+	background: #FFFFFF;
+	box-shadow: 0 3px 10px rgb(38 60 74 / 12%);
+	color: #26323A;
+	font-family: var(--font-body);
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.7;
+}
+
+.meet-the-creek-page .project-quote-heading {
+	margin: 0 0 12px;
+	color: #33658A;
+	font-family: var(--font-heading);
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1.4;
+	text-align: left;
+}
+
+.meet-the-creek-page .project-quote p {
+	margin: 0;
+	font-family: var(--font-body);
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.7;
 }
 
 .meet-the-creek-page .timeline-entry h5 {
