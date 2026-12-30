@@ -596,7 +596,8 @@ button.about-action:not(:disabled) {
 }
 
 button.about-action:hover,
-a.about-action--copy:hover {
+a.about-action--copy:hover,
+a.about-action--resume:hover {
 	border-color: var(--color-interactive);
 	background: var(--color-interactive);
 	box-shadow: 0 7px 16px rgb(31 48 63 / 20%);
@@ -604,7 +605,8 @@ a.about-action--copy:hover {
 }
 
 button.about-action:active,
-a.about-action--copy:active {
+a.about-action--copy:active,
+a.about-action--resume:active {
 	transform: translateY(2px) scale(0.985);
 	box-shadow: 0 2px 5px rgb(31 48 63 / 18%), inset 0 2px 4px rgb(31 48 63 / 12%);
 }
@@ -660,7 +662,8 @@ a.about-action--copy:active {
 	color: var(--color-structure);
 }
 
-.about-page .about-action--resume:disabled {
+.about-page a.about-action--resume {
+	text-decoration: none;
 	border-color: rgb(51 101 138 / 36%);
 	background:
 		linear-gradient(135deg, rgb(38 120 183 / 42%), transparent 58%),
@@ -668,7 +671,6 @@ a.about-action--copy:active {
 		var(--color-canvas);
 	box-shadow: 0 4px 10px rgb(31 48 63 / 12%);
 	color: var(--color-text);
-	cursor: not-allowed;
 }
 
 .email-toast[hidden] {
@@ -989,9 +991,8 @@ div.project-hero-media {
 	width: 100vw;
 	transform: translateX(-50%);
 	background:
-		linear-gradient(to bottom, transparent 78%, var(--color-canvas) 100%),
-		linear-gradient(135deg, rgb(38 120 183 / 16%), transparent 58%),
-		linear-gradient(315deg, rgb(85 221 224 / 22%), transparent 52%),
+		linear-gradient(135deg, rgb(38 120 183 / 12%), transparent 58%),
+		linear-gradient(315deg, rgb(85 221 224 / 18%), transparent 52%),
 		var(--color-canvas);
 	content: "";
 }
@@ -1027,25 +1028,30 @@ div.project-hero-media {
 }
 
 .service-card {
+	display: flex;
+	flex-direction: column;
 	min-height: 220px;
 	padding: 28px 24px;
 	border: 1px solid rgb(51 101 138 / 24%);
-	border-top: 4px solid var(--service-color, var(--color-interactive));
 	border-radius: 4px;
 	background: #FFFFFF;
+	box-shadow: 0 8px 20px rgb(31 48 63 / 12%);
 	text-align: center;
 }
 
 .service-card--ux-design {
 	--service-color: #736ED1;
+	--service-tint: 115 110 209;
 }
 
 .service-card--content-design {
 	--service-color: #1B8BBB;
+	--service-tint: 27 139 187;
 }
 
 .service-card--technical-writing {
 	--service-color: #08A5A3;
+	--service-tint: 8 165 120;
 }
 
 .service-card h2 {
@@ -1058,9 +1064,30 @@ div.project-hero-media {
 }
 
 .service-card p {
-	margin: 14px 0 0;
+	margin: 14px 0 12px;
 	font-size: 15px;
 	line-height: 1.6;
+}
+
+.service-resume {
+	margin: auto auto 0;
+	border-color: rgb(var(--service-tint) / 36%);
+	background:
+		linear-gradient(135deg, rgb(var(--service-tint) / 38%), transparent 58%),
+		linear-gradient(315deg, rgb(85 221 224 / 36%), transparent 52%),
+		var(--color-canvas);
+	box-shadow: 0 4px 10px rgb(31 48 63 / 12%);
+	color: var(--color-text);
+}
+
+.service-resume:disabled {
+	border-color: rgb(var(--service-tint) / 36%);
+	background:
+		linear-gradient(135deg, rgb(var(--service-tint) / 38%), transparent 58%),
+		linear-gradient(315deg, rgb(85 221 224 / 36%), transparent 52%),
+		var(--color-canvas);
+	color: var(--color-text);
+	cursor: not-allowed;
 }
 
 .work-history {
