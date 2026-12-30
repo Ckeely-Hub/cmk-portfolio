@@ -953,6 +953,23 @@ div.project-hero-media {
 	line-height: 1.4;
 }
 
+.project-results-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+	align-items: start;
+	gap: 32px;
+}
+
+.project-results-copy {
+	min-width: 0;
+}
+
+@media (max-width: 760px) {
+	.project-results-layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
 .services-page {
 	width: min(100% - 64px, 1120px);
 	margin-inline: auto;
@@ -1459,6 +1476,11 @@ div.project-hero-media {
 	width: min(100%, 760px);
 	margin-top: 20px;
 	margin-inline: auto;
+}
+
+.image-carousel--results {
+	width: min(100%, 288px);
+	margin-top: 28px;
 }
 
 .image-carousel-viewport {
@@ -2863,13 +2885,23 @@ body.home-page .hero {
 }
 
 .meet-the-creek-page .test-evidence-image {
+	display: block;
 	width: min(100%, 760px);
 	margin-inline: auto;
 	border-radius: 12px;
 	box-shadow: 0 3px 10px rgb(38 60 74 / 12%);
 }
 
+.meet-the-creek-page .project-results > .test-evidence-image {
+	width: 100%;
+	margin-top: 24px;
+}
+
 .meet-the-creek-page .usability-testing-image {
+	margin-top: 24px;
+}
+
+.meet-the-creek-page .eye-tracking-results-image {
 	margin-top: 24px;
 }
 
