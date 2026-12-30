@@ -1431,6 +1431,80 @@ div.project-hero-media {
 	margin-inline: 0;
 }
 
+.insight-carousel {
+	width: min(100%, 760px);
+	margin-top: 20px;
+	margin-inline: auto;
+}
+
+.insight-carousel-viewport {
+	overflow-x: auto;
+	scroll-behavior: smooth;
+	scroll-snap-type: x mandatory;
+	border-radius: 4px;
+	box-shadow: 0 4px 14px rgb(26 32 44 / 16%);
+}
+
+.insight-carousel-track {
+	display: flex;
+}
+
+.insight-carousel-slide {
+	flex: 0 0 100%;
+	min-width: 0;
+	margin: 0;
+	scroll-snap-align: start;
+}
+
+.insight-carousel-slide img {
+	width: 100%;
+	border-radius: 4px;
+}
+
+.insight-carousel-controls {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+	margin-top: 12px;
+}
+
+.insight-carousel-button {
+	width: 40px;
+	height: 40px;
+	border: 1px solid rgb(51 101 138 / 36%);
+	border-radius: 4px;
+	background: var(--color-canvas);
+	color: var(--color-structure);
+	font-size: 22px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.insight-carousel-button:focus-visible,
+.insight-carousel-viewport:focus-visible {
+	outline: 3px solid var(--color-interactive);
+	outline-offset: 3px;
+}
+
+.insight-carousel-button:disabled {
+	opacity: 0.45;
+	cursor: default;
+}
+
+.insight-carousel-count {
+	min-width: 48px;
+	color: var(--color-structure);
+	font-variant-numeric: tabular-nums;
+	text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.insight-carousel-viewport {
+		scroll-behavior: auto;
+	}
+}
+
 .hero h1 {
 	margin: 0;
 	color: var(--color-structure);

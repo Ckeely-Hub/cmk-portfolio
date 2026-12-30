@@ -158,6 +158,33 @@ if (prototypeTabs) {
 	});
 }
 
+document.querySelectorAll("[data-image-carousel]").forEach((carousel) => {
+	const viewport = carousel.querySelector("[data-carousel-viewport]");
+	const slides = Array.from(carousel.querySelectorAll(".insight-carousel-slide"));
+	const previousButton = carousel.querySelector("[data-carousel-previous]");
+	const nextButton = carousel.querySelector("[data-carousel-next]");
+	const count = carousel.querySelector("[data-carousel-count]");
+
+	function updateCarousel() {
+		const activeIndex = Math.round(viewport.scrollLeft / viewport.clientWidth);
+		previousButton.disabled = activeIndex <= 0;
+		nextButton.disabled = activeIndex >= slides.length - 1;
+		count.textContent = `${activeIndex + 1} / ${slides.length}`;
+	}
+
+	previousButton.addEventListener("click", () => {
+		viewport.scrollBy({ left: -viewport.clientWidth, behavior: "smooth" });
+	});
+
+	nextButton.addEventListener("click", () => {
+		viewport.scrollBy({ left: viewport.clientWidth, behavior: "smooth" });
+	});
+
+	viewport.addEventListener("scroll", updateCarousel, { passive: true });
+	window.addEventListener("resize", updateCarousel);
+	updateCarousel();
+});
+
 if (copyEmailButton && emailToast) {
 	let emailToastTimer;
 
