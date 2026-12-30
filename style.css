@@ -2862,6 +2862,17 @@ body.home-page .hero {
 	line-height: 1.7;
 }
 
+.meet-the-creek-page .test-evidence-image {
+	width: min(100%, 760px);
+	margin-inline: auto;
+	border-radius: 12px;
+	box-shadow: 0 3px 10px rgb(38 60 74 / 12%);
+}
+
+.meet-the-creek-page .usability-testing-image {
+	margin-top: 24px;
+}
+
 .meet-the-creek-page .project-quote-heading {
 	margin: 0 0 12px;
 	color: #33658A;
