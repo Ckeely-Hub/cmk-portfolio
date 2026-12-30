@@ -160,7 +160,7 @@ if (prototypeTabs) {
 
 document.querySelectorAll("[data-image-carousel]").forEach((carousel) => {
 	const viewport = carousel.querySelector("[data-carousel-viewport]");
-	const slides = Array.from(carousel.querySelectorAll(".insight-carousel-slide"));
+	const slides = Array.from(carousel.querySelectorAll(".image-carousel-slide"));
 	const previousButton = carousel.querySelector("[data-carousel-previous]");
 	const nextButton = carousel.querySelector("[data-carousel-next]");
 	const count = carousel.querySelector("[data-carousel-count]");

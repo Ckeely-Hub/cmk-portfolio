@@ -1455,13 +1455,13 @@ div.project-hero-media {
 	}
 }
 
-.insight-carousel {
+.image-carousel {
 	width: min(100%, 760px);
 	margin-top: 20px;
 	margin-inline: auto;
 }
 
-.insight-carousel-viewport {
+.image-carousel-viewport {
 	overflow-x: auto;
 	scroll-behavior: smooth;
 	scroll-snap-type: x mandatory;
@@ -1469,23 +1469,23 @@ div.project-hero-media {
 	box-shadow: 0 4px 14px rgb(26 32 44 / 16%);
 }
 
-.insight-carousel-track {
+.image-carousel-track {
 	display: flex;
 }
 
-.insight-carousel-slide {
+.image-carousel-slide {
 	flex: 0 0 100%;
 	min-width: 0;
 	margin: 0;
 	scroll-snap-align: start;
 }
 
-.insight-carousel-slide img {
+.image-carousel-slide img {
 	width: 100%;
 	border-radius: 4px;
 }
 
-.insight-carousel-controls {
+.image-carousel-controls {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -1493,7 +1493,7 @@ div.project-hero-media {
 	margin-top: 12px;
 }
 
-.insight-carousel-button {
+.image-carousel-button {
 	width: 40px;
 	height: 40px;
 	border: 1px solid rgb(51 101 138 / 36%);
@@ -1505,26 +1505,49 @@ div.project-hero-media {
 	cursor: pointer;
 }
 
-.insight-carousel-button:focus-visible,
-.insight-carousel-viewport:focus-visible {
+.image-carousel-button:focus-visible,
+.image-carousel-viewport:focus-visible {
 	outline: 3px solid var(--color-interactive);
 	outline-offset: 3px;
 }
 
-.insight-carousel-button:disabled {
+.image-carousel-button:disabled {
 	opacity: 0.45;
 	cursor: default;
 }
 
-.insight-carousel-count {
+.image-carousel-count {
 	min-width: 48px;
 	color: var(--color-structure);
 	font-variant-numeric: tabular-nums;
 	text-align: center;
 }
 
+.onboarding-image-strip {
+	display: flex;
+	width: 100%;
+	gap: 10px;
+	overflow-x: auto;
+	margin-top: 20px;
+	padding: 8px;
+}
+
+.onboarding-image-strip figure {
+	flex: 1 0 0;
+	min-width: 72px;
+	margin: 0;
+}
+
+.onboarding-image-strip img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 4px;
+	box-shadow: 0 2px 7px rgb(26 32 44 / 18%);
+}
+
 @media (prefers-reduced-motion: reduce) {
-	.insight-carousel-viewport {
+	.image-carousel-viewport {
 		scroll-behavior: auto;
 	}
 }
@@ -2976,6 +2999,23 @@ body.home-page .hero {
 	color: #2678B7;
 	font-weight: 500;
 	text-align: left;
+}
+
+.onboarding-phase-label {
+	color: #2678B7;
+	font-weight: 500;
+}
+
+.onboarding-phase-icon {
+	display: inline-block;
+	width: 18px;
+	height: 18px;
+	margin-right: 6px;
+	vertical-align: -4px;
+}
+
+.onboarding-phase-icon [fill="currentColor"] {
+	fill-opacity: 0.78;
 }
 
 .prototype-label-icon {
