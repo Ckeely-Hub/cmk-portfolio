@@ -1,5 +1,5 @@
-const copyEmailButton = document.querySelector("[data-copy-email]");
-const emailToast = document.querySelector("#email-copy-toast");
+const copyEmailButtons = document.querySelectorAll("[data-copy-email]");
+let emailToast = document.querySelector("#email-copy-toast");
 const mobileMenuButton = document.querySelector("[data-mobile-menu-toggle]");
 const minorTooltip = document.querySelector("[data-minor-tooltip]");
 
@@ -185,7 +185,34 @@ document.querySelectorAll("[data-image-carousel]").forEach((carousel) => {
 	updateCarousel();
 });
 
-if (copyEmailButton && emailToast) {
+if (copyEmailButtons.length) {
+	if (!emailToast) {
+		emailToast = document.createElement("div");
+		emailToast.className = "email-toast";
+		emailToast.id = "email-copy-toast";
+		emailToast.setAttribute("role", "status");
+		emailToast.setAttribute("aria-live", "polite");
+		emailToast.setAttribute("aria-atomic", "true");
+		emailToast.hidden = true;
+
+		const toastIcon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+		toastIcon.setAttribute("class", "email-toast-icon");
+		toastIcon.setAttribute("viewBox", "0 0 24 24");
+		toastIcon.setAttribute("aria-hidden", "true");
+		const toastCircle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+		toastCircle.setAttribute("cx", "12");
+		toastCircle.setAttribute("cy", "12");
+		toastCircle.setAttribute("r", "10");
+		const toastCheck = document.createElementNS("http://www.w3.org/2000/svg", "path");
+		toastCheck.setAttribute("d", "m7.5 12.5 3 3 6-7");
+		toastIcon.append(toastCircle, toastCheck);
+
+		const toastMessage = document.createElement("span");
+		toastMessage.textContent = "Email copied to clipboard.";
+		emailToast.append(toastIcon, toastMessage);
+		document.body.append(emailToast);
+	}
+
 	let emailToastTimer;
 
 	function fallbackCopyText(text) {
@@ -201,32 +228,43 @@ if (copyEmailButton && emailToast) {
 		return copied;
 	}
 
-	copyEmailButton.addEventListener("click", async () => {
-		const email = "cmkchloe@tktechs.com";
-		let copied = false;
+	for (const copyEmailButton of copyEmailButtons) {
+		copyEmailButton.addEventListener("click", async () => {
+			const email = "cmkchloe@tktechs.com";
+			let copied = false;
 
-		try {
-			if (navigator.clipboard?.writeText) {
-				await navigator.clipboard.writeText(email);
-				copied = true;
+			try {
+				if (navigator.clipboard?.writeText) {
+					await navigator.clipboard.writeText(email);
+					copied = true;
+				}
+			} catch {
+				copied = fallbackCopyText(email);
 			}
-		} catch {
-			copied = fallbackCopyText(email);
-		}
 
-		if (!copied) {
-			copied = fallbackCopyText(email);
-		}
-		if (!copied) {
-			return;
-		}
+			if (!copied) {
+				copied = fallbackCopyText(email);
+			}
+			if (!copied) {
+				return;
+			}
 
-		window.clearTimeout(emailToastTimer);
-		emailToast.hidden = false;
-		window.requestAnimationFrame(() => emailToast.classList.add("is-visible"));
-		emailToastTimer = window.setTimeout(() => {
-			emailToast.classList.remove("is-visible");
-			emailToast.hidden = true;
-		}, 4000);
-	});
+			let buttonLabel = copyEmailButton.querySelector("span");
+			if (!buttonLabel) {
+				buttonLabel = document.createElement("span");
+				copyEmailButton.append(buttonLabel);
+			}
+			buttonLabel.textContent = email;
+			copyEmailButton.setAttribute("aria-label", email);
+			copyEmailButton.classList.add("is-copied");
+
+			window.clearTimeout(emailToastTimer);
+			emailToast.hidden = false;
+			window.requestAnimationFrame(() => emailToast.classList.add("is-visible"));
+			emailToastTimer = window.setTimeout(() => {
+				emailToast.classList.remove("is-visible");
+				emailToast.hidden = true;
+			}, 4000);
+		});
+	}
 }

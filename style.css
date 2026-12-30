@@ -133,6 +133,46 @@ body.home-page .site-header {
 	border-radius: 50%;
 	background: var(--color-canvas);
 	color: var(--color-structure);
+	transition: box-shadow 180ms ease;
+}
+
+.footer-icon-placeholder:hover {
+	box-shadow: 0 4px 10px rgb(31 48 63 / 18%);
+}
+
+.footer-icon-link {
+	text-decoration: none;
+}
+
+.footer-icon-copy {
+	padding: 0;
+	font: inherit;
+	cursor: pointer;
+}
+
+.footer-icon-copy.is-copied {
+	display: inline-flex;
+	width: auto;
+	min-width: max-content;
+	padding-inline: 12px;
+	border-radius: 20px;
+	align-items: center;
+	gap: 8px;
+	justify-content: center;
+}
+
+.footer-icon-copy.is-copied > span {
+	white-space: nowrap;
+}
+
+.footer-icon-copy:focus-visible {
+	outline: 3px solid var(--color-interactive);
+	outline-offset: 3px;
+}
+
+.footer-icon-link:focus-visible {
+	outline: 3px solid var(--color-interactive);
+	outline-offset: 3px;
 }
 
 .footer-icon-placeholder > span {
@@ -1952,6 +1992,19 @@ body.home-page .hero {
 
 	.footer-contact {
 		align-items: flex-start;
+	}
+
+	.footer-icons {
+		gap: 10px;
+	}
+
+	.footer-icon-copy.is-copied {
+		gap: 6px;
+		padding-inline: 8px;
+	}
+
+	.footer-icon-copy.is-copied > span {
+		font-size: 12px;
 	}
 
 	.site-nav {
